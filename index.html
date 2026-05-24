@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- QR Code Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <title>QR Code Generator</title>
+</head>
+
+<body
+    class="min-h-screen flex items-center justify-center bg-gradient-to-br from-purple-500 via-pink-500 to-red-500 p-5">
+
+    <div class="bg-white w-full max-w-md p-8 rounded-3xl shadow-2xl text-center">
+
+        <h1 class="text-3xl font-bold text-gray-800 mb-3">
+            QR Code Generator
+        </h1>
+
+        <p class="text-gray-500 mb-6">
+            Enter text or URL
+        </p>
+
+        <!-- Input -->
+        <input type="text" id="qr-input" placeholder="Enter text or URL"
+            class="w-full border-2 border-pink-300 px-4 py-3 rounded-xl outline-none focus:border-purple-500 mb-5" />
+
+        <!-- Button -->
+        <button id="generate-btn"
+            class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-3 rounded-xl font-semibold hover:scale-105 transition duration-300">
+            Generate QR Code
+        </button>
+
+        <!-- QR Code -->
+        <div id="qr-box" class="mt-8 flex justify-center"></div>
+
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
