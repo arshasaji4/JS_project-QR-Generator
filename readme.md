@@ -4,7 +4,7 @@ A simple and responsive QR Code Generator built using HTML, Tailwind CSS, and Ja
 Users can enter any text or URL and instantly generate a QR code.
 
 ## live at
-[live@]()
+[live@](https://qrgeneratorj.netlify.app/)
 
 ## PREVIEW
 ![image](qr.png)
